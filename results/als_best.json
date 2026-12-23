@@ -1,0 +1,13 @@
+{
+  "explicit": {
+    "rank": 20,
+    "regParam": 0.08,
+    "maxIter": 12
+  },
+  "implicit": {
+    "rank": 100,
+    "regParam": 0.1,
+    "alpha": 1.0,
+    "maxIter": 12
+  }
+}

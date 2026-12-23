@@ -1,0 +1,8 @@
+pyspark>=3.5,<5
+numpy
+streamlit
+plotly
+pandas
+matplotlib
+python-docx
+python-pptx

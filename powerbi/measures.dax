@@ -1,0 +1,31 @@
+// Paste each measure via: Home > New measure.  Create a table "Measures" first (Enter data, one empty column) to keep them together.
+
+// ---- Page 1: Key insights (table kpi_summary has columns Metric, Value)
+Ratings        = CALCULATE ( SUM ( kpi_summary[Value] ), kpi_summary[Metric] = "Ratings" )
+Readers        = CALCULATE ( SUM ( kpi_summary[Value] ), kpi_summary[Metric] = "Readers" )
+Books          = CALCULATE ( SUM ( kpi_summary[Value] ), kpi_summary[Metric] = "Books" )
+Sparsity %     = CALCULATE ( SUM ( kpi_summary[Value] ), kpi_summary[Metric] = "Empty matrix %" ) / 100
+Mean Rating    = CALCULATE ( SUM ( kpi_summary[Value] ), kpi_summary[Metric] = "Mean rating" )
+Top10 Share    = CALCULATE ( SUM ( kpi_summary[Value] ), kpi_summary[Metric] = "Top 10% books share of ratings %" ) / 100
+
+// ---- Page 2: Model comparison (table model_metrics_long)
+Metric Value   = AVERAGE ( model_metrics_long[Value] )
+Best Model (selected metric) =
+VAR _dir = SELECTEDVALUE ( model_metrics_long[Direction] )
+VAR _t   = SUMMARIZE ( model_metrics_long, model_metrics_long[Model], "v", AVERAGE ( model_metrics_long[Value] ) )
+RETURN IF ( _dir = "Lower is better",
+            MINX ( TOPN ( 1, _t, [v], ASC  ), model_metrics_long[Model] ),
+            MAXX ( TOPN ( 1, _t, [v], DESC ), model_metrics_long[Model] ) )
+Best NDCG Model = MAXX ( TOPN ( 1, model_comparison, model_comparison[NDCG@10], DESC ), model_comparison[Model] )
+Best RMSE Model = MAXX ( TOPN ( 1, model_comparison, model_comparison[RMSE], ASC ), model_comparison[Model] )
+NDCG Lift vs Popularity =
+DIVIDE ( MAX ( model_comparison[NDCG@10] ),
+         CALCULATE ( MAX ( model_comparison[NDCG@10] ), model_comparison[Model] = "Popularity" ) ) - 1
+
+// ---- Page 3: Recommendations (table sample_recommendations)
+Hits in Top 10 = SUM ( sample_recommendations[liked_later] )
+Hit Rate (sample) = DIVIDE ( [Hits in Top 10], COUNTROWS ( sample_recommendations ) )
+
+// ---- Page 4: Scalability (table scalability)
+Item CF Seconds = SUM ( scalability[item_cf_s] )
+ALS Seconds     = SUM ( scalability[als_s] )

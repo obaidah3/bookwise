@@ -1,0 +1,29 @@
+Model,Metric,Value,Group,Direction
+Popularity,RMSE,0.9379,Rating error,Lower is better
+Popularity,MAE,0.7433,Rating error,Lower is better
+Popularity,Precision@10,0.0403,Ranking quality,Higher is better
+Popularity,Recall@10,0.0261,Ranking quality,Higher is better
+Popularity,NDCG@10,0.0446,Ranking quality,Higher is better
+Popularity,HitRate@10,0.2038,Ranking quality,Higher is better
+Popularity,Coverage%,0.52,Catalogue coverage,Higher is better
+Item-based CF,RMSE,0.9695,Rating error,Lower is better
+Item-based CF,MAE,0.7091,Rating error,Lower is better
+Item-based CF,Precision@10,0.0796,Ranking quality,Higher is better
+Item-based CF,Recall@10,0.0534,Ranking quality,Higher is better
+Item-based CF,NDCG@10,0.0877,Ranking quality,Higher is better
+Item-based CF,HitRate@10,0.4086,Ranking quality,Higher is better
+Item-based CF,Coverage%,38.24,Catalogue coverage,Higher is better
+ALS,RMSE,0.852,Rating error,Lower is better
+ALS,MAE,0.6589,Rating error,Lower is better
+ALS,Precision@10,0.0711,Ranking quality,Higher is better
+ALS,Recall@10,0.0485,Ranking quality,Higher is better
+ALS,NDCG@10,0.0768,Ranking quality,Higher is better
+ALS,HitRate@10,0.4184,Ranking quality,Higher is better
+ALS,Coverage%,25.28,Catalogue coverage,Higher is better
+Content-based,RMSE,0.9713,Rating error,Lower is better
+Content-based,MAE,0.7122,Rating error,Lower is better
+Content-based,Precision@10,0.0573,Ranking quality,Higher is better
+Content-based,Recall@10,0.0387,Ranking quality,Higher is better
+Content-based,NDCG@10,0.0646,Ranking quality,Higher is better
+Content-based,HitRate@10,0.3117,Ranking quality,Higher is better
+Content-based,Coverage%,69.9,Catalogue coverage,Higher is better

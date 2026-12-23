@@ -1,0 +1,20 @@
+{
+  "name": "BookWise",
+  "dataColors": ["#8C3B2E", "#2F6F8F", "#4C8C5A", "#C79A2B", "#6B5B95", "#999999"],
+  "background": "#FFFFFF", "foreground": "#2B1D1A", "tableAccent": "#8C3B2E",
+  "good": "#4C8C5A", "neutral": "#C79A2B", "bad": "#B3261E",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#2B1D1A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 11, "color": "#4A3F3B"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 32, "color": "#8C3B2E"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "title": [{"show": true, "fontColor": {"solid": {"color": "#2B1D1A"}}, "fontSize": 14}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+      "border": [{"show": true, "color": {"solid": {"color": "#E6DCD3"}}, "radius": 8}],
+      "dropShadow": [{"show": false}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F6F1EC"}}, "transparency": 0}]}}
+  }
+}

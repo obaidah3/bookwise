@@ -1,0 +1,19 @@
+{
+  "raw_ratings": 5976479,
+  "clean_ratings": 5976479,
+  "users": 53424,
+  "books_rated": 10000,
+  "books": 10000,
+  "train_rows": 4759759,
+  "test_rows": 1216720,
+  "item_tag_rows": 539206,
+  "distinct_tags": 25812,
+  "quick_mode": false,
+  "sparsity_pct": 98.881,
+  "top10pct_books_share": 53.2,
+  "avg_ratings_per_user": 111.9,
+  "min_ratings_per_user": 19,
+  "max_ratings_per_user": 200,
+  "global_mean_rating": 3.92,
+  "eval_users": 10000
+}

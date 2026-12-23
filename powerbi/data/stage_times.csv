@@ -1,0 +1,17 @@
+Stage,Seconds
+0 download,0.0
+1 etl to parquet,74.0
+2 eda,5.7
+fit Popularity,0.9
+rank Popularity,10.0
+predict Popularity,3.6
+fit Item-based CF,211.6
+rank Item-based CF,100.8
+predict Item-based CF,89.0
+fit ALS,309.0
+rank ALS,31.9
+predict ALS,5.4
+fit Content-based,96.0
+rank Content-based,40.7
+predict Content-based,91.9
+5 export for dashboard,6.5

@@ -1,0 +1,8 @@
+/data/
+results_quick/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+hadoop/
+*.log

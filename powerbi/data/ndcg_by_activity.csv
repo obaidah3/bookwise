@@ -1,0 +1,13 @@
+Model,group,NDCG@10,users
+Popularity,1. light (<75 ratings),0.0344,2186
+Popularity,2. medium (75-99),0.0408,4883
+Popularity,3. heavy (100+),0.0586,2931
+Item-based CF,1. light (<75 ratings),0.0872,2186
+Item-based CF,2. medium (75-99),0.0855,4883
+Item-based CF,3. heavy (100+),0.0917,2931
+ALS,1. light (<75 ratings),0.0766,2186
+ALS,2. medium (75-99),0.0749,4883
+ALS,3. heavy (100+),0.0801,2931
+Content-based,1. light (<75 ratings),0.0724,2186
+Content-based,2. medium (75-99),0.0613,4883
+Content-based,3. heavy (100+),0.0643,2931

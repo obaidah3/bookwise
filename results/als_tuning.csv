@@ -1,0 +1,11 @@
+model,rank,regParam,alpha,metric,value
+explicit,10,0.08,,val RMSE,0.8517
+explicit,20,0.08,,val RMSE,0.8509
+explicit,20,0.15,,val RMSE,0.8546
+explicit,50,0.15,,val RMSE,0.8544
+implicit,48,0.1,0.3,val NDCG@10,0.0561
+implicit,48,0.1,1.0,val NDCG@10,0.0544
+implicit,48,0.1,2.0,val NDCG@10,0.0534
+implicit,48,0.1,10.0,val NDCG@10,0.0494
+implicit,48,0.1,40.0,val NDCG@10,0.0395
+implicit,100,0.1,1.0,val NDCG@10,0.0584
